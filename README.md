@@ -96,10 +96,17 @@
 | 🚀 [«Студенческий проект НТИ: от идеи к прототипу»](https://academy-adm-v2.sk.ru/api/certificate/event/LyoIVMZf4QeyRfdmRMaVuP6gbx9YHGNMtDglwOl86G11tmMbQymxMevwkeXxe8rusLFnJhK5s3Ur3YhT91u51XuJZmdygjk1MtVchqukiZ61N4GXl3NGhziv9ePzxb5Pakg7G35uLZGSB9EX0mq4HmPsFrkpYpzzwHxHnVsXuya0aOHVztaM341Ubk7LsWfuDOCqmIACCI6upXgFUHgjVTadD24I2vp22dKkRfcEP9olraFLFUlsbdd7RO), 26 часов | Академия наставников | май 2025 |
 | 📣 [Digital Marketing](https://app-eu1.hubspot.com/academy/achievements/26jn3yjd/en/1/-/digital-marketing-certified) | HubSpot Academy | сентябрь 2026 |
 
+## 🧩 Избранные проекты
+
+| Проект | Описание |
+| --- | --- |
+| 💚 [HealthApp](https://github.com/S1nuso1d/HealthApp) | Android-приложение и backend для персонального мониторинга здоровья: FastAPI, PostgreSQL, Kotlin |
+| 🎬 [Video Auditor](https://github.com/S1nuso1d/video) | Сервис анализа видео: FastAPI, фоновые задачи, PostgreSQL, FFprobe, OpenCV и Gemini |
+| 🖥️ [Peripheral Control Center](https://github.com/S1nuso1d/Peripheral-Control-Center) | Windows-приложение для обнаружения устройств и мониторинга заряда периферии |
+
 ## 🔗 Профили и материалы
 
-- 💻 [GitHub — исходный код и проекты](https://github.com/S1nuso1d)
-- 💚 [HealthApp — основной проект](https://github.com/S1nuso1d/HealthApp)
+- 💻 [GitHub — все публичные репозитории](https://github.com/S1nuso1d)
 - 🌐 [Сайт HealthApp](https://s1nuso1d.github.io/HealthApp/)
 - 📄 [Резюме на HH.ru](https://voronezh.hh.ru/resume/fc4612b5ff0c0e35c70039ed1f674332697079)
 - 💼 [Профиль на Хабр Карьере](https://career.habr.com/s1nuso1d)
